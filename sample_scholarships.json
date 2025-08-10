@@ -1,5 +1,192 @@
-{
-    "fruit": "Apple",
-    "size": "Large",
-    "color": "Red"
-}
+[
+  {
+    "title": "Excellence in STEM Scholarship",
+    "provider": "User-specified / Custom",
+    "description": "For students demonstrating leadership and excellence in STEM.",
+    "amount": "varies",
+    "eligibility": "Students with strong STEM achievements and leadership",
+    "keywords": "STEM,computer science,mathematics,engineering,research,python,java,c++",
+    "deadline": "2026-01-15",
+    "region": "Canada (general)"
+  },
+  {
+    "title": "Community Leadership Award",
+    "provider": "User-specified / Custom",
+    "description": "For students with significant volunteer or community leadership impact.",
+    "amount": "varies",
+    "eligibility": "Strong volunteer record and leadership roles",
+    "keywords": "community,volunteer,leadership,service,management,coach",
+    "deadline": "2025-11-01",
+    "region": "Canada (general)"
+  },
+  {
+    "title": "Future Innovators in Tech Grant",
+    "provider": "User-specified / Custom",
+    "description": "A grant for students who have built innovative software projects.",
+    "amount": "varies",
+    "eligibility": "Students who have built demonstrable software projects",
+    "keywords": "software,developer,engineering,python,react,git,sql",
+    "deadline": "2026-02-20",
+    "region": "Canada (general)"
+  },
+  {
+    "title": "Loran Award (Loran Scholars Foundation)",
+    "provider": "Loran Scholars Foundation",
+    "description": "Major leadership-based undergraduate award combining funding with mentorship and summer internship opportunities.",
+    "amount": "valued at ~ $100,000+ over 4 years (financial + program value)",
+    "eligibility": "Canadian citizens/permanent residents: leadership, character, service and academic strength",
+    "keywords": "leadership,service,mentorship,undergraduate,community",
+    "deadline": "typical application cycle: mid-October (varies) ",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Schulich Leader Scholarships",
+    "provider": "The Schulich Foundation",
+    "description": "Top STEM undergraduate scholarships for entrepreneurial-minded students; school-nomination required.",
+    "amount": "up to $120,000 (engineering) or $100,000 (science/math) over 4 years",
+    "eligibility": "High school graduates; nominated by their high school; pursuing STEM at partner universities",
+    "keywords": "STEM,engineering,science,entrepreneur,nomination",
+    "deadline": "school nomination / nominee deadlines typically Jan–Feb (yearly)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "TD Scholarships for Community Leadership",
+    "provider": "TD Bank Group",
+    "description": "Recognizes exceptional community leadership with financial support, mentorship and paid summer employment.",
+    "amount": "up to $70,000 (includes tuition support, living stipend, and paid summer opportunities)",
+    "eligibility": "High school or CEGEP students who have shown outstanding community leadership",
+    "keywords": "community,leadership,volunteer,service,mentorship",
+    "deadline": "typically opens in September; major deadline in November (varies by year)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Vanier Canada Graduate Scholarships (Vanier CGS)",
+    "provider": "Government of Canada",
+    "description": "Prestigious doctoral scholarship to attract top doctoral students to Canadian institutions.",
+    "amount": "$50,000 per year for up to 3 years",
+    "eligibility": "Doctoral candidates (nominated by Canadian host institutions) with academic excellence, research potential and leadership",
+    "keywords": "PhD,doctoral,research,leadership,vanier",
+    "deadline": "institutional nominations typically submitted in Oct/Nov (check host institution)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Banting Postdoctoral Fellowships",
+    "provider": "Government of Canada (Banting)",
+    "description": "High-prestige postdoctoral award to attract top postdoctoral researchers to Canada.",
+    "amount": "$70,000 per year (typically) for up to 2 years",
+    "eligibility": "Postdoctoral researchers (competitive; eligibility window applies)",
+    "keywords": "postdoc,research,fellowship,academic",
+    "deadline": "annual competition (dates vary); check official Banting program page (program status may change)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Canada Graduate Scholarships — Master's (Tri-Agency / NSERC/CIHR/SSHRC CGS-M)",
+    "provider": "Tri-Agency (NSERC / SSHRC / CIHR)",
+    "description": "Master's level tri-agency scholarship supporting graduate research training.",
+    "amount": "$27,000 for 12 months (CGS-M typical value)",
+    "eligibility": "Masters students conducting research in eligible fields; Canadian citizens/permanent residents often eligible (depends on agency)",
+    "keywords": "masters,graduate,research,NSERC,CIHR,SSHRC",
+    "deadline": "Tri-agency deadlines typically in late November – early December (varies by year)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "SSHRC Doctoral Fellowships / Awards",
+    "provider": "Social Sciences and Humanities Research Council (SSHRC)",
+    "description": "Graduate funding for doctoral students in social sciences and humanities.",
+    "amount": "Typical doctoral values up to ~$40,000/year (varies by program)",
+    "eligibility": "Doctoral students in SSH disciplines; Canadian citizen/permanent resident or others (check rules)",
+    "keywords": "doctoral,sshc,humanities,social sciences,research",
+    "deadline": "annual competitions; check SSHRC site for current dates",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Pierre Elliott Trudeau Foundation Doctoral Scholarships",
+    "provider": "Pierre Elliott Trudeau Foundation",
+    "description": "Doctoral scholarships supporting research in humanities and social sciences with leadership/engagement components.",
+    "amount": "up to $50,000 per year for up to 3 years (plus allowances)",
+    "eligibility": "Doctoral candidates pursuing research in social sciences/humanities with civic leadership potential",
+    "keywords": "doctoral,trudeau,leadership,public policy,humanities",
+    "deadline": "annual call (typically autumn; check Foundation site for exact date)",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "Indspire — Building Brighter Futures (Bursaries & Scholarships)",
+    "provider": "Indspire",
+    "description": "Centralized application opens for hundreds of Indigenous-specific scholarships, bursaries and awards.",
+    "amount": "varies widely (many awards available each year)",
+    "eligibility": "First Nations, Inuit and Métis students (varies by award)",
+    "keywords": "Indigenous,First Nations,Inuit,Metis,bursary,scholarship",
+    "deadline": "three annual deadlines commonly: August 1, November 1, February 1 (annual cycle)",
+    "region": "National (Canada) - Indigenous focused"
+  },
+  {
+    "title": "Mitacs Globalink Research Internship (GRI)",
+    "provider": "Mitacs",
+    "description": "Competitive undergraduate research internship program bringing international undergrads to Canadian labs (and partner programs).",
+    "amount": "funding covers travel/visa/ stipend/placement (varies by call)",
+    "eligibility": "Undergraduate students from eligible partner countries (see Mitacs website)",
+    "keywords": "research internship,undergraduate,mitacs,STEM",
+    "deadline": "application and project-deadlines vary (commonly spring/summer calls; check Mitacs for current dates)",
+    "region": "National (Canada) / international participants"
+  },
+  {
+    "title": "RBC Future Launch Scholarships (and RBC awards)",
+    "provider": "Royal Bank of Canada (RBC)",
+    "description": "A family of scholarships aimed at youth employment, inclusion, and access — multiple tracks (Indigenous, Black youth, general Future Launch, etc.).",
+    "amount": "varies by stream (examples: $1,500 micro-awards up to $10,000+ for some streams)",
+    "eligibility": "Varies by stream (youth, Indigenous, Black students, those pursuing career development)",
+    "keywords": "RBC,Future Launch,Indigenous,Black youth,career,scholarship",
+    "deadline": "varies by stream; check RBC Future Launch pages for timelines",
+    "region": "National (Canada)"
+  },
+  {
+    "title": "UBC International Major Entrance Scholarship (IMES) & OIS",
+    "provider": "University of British Columbia (UBC)",
+    "description": "Major entrance scholarships for outstanding international students (IMES) and Outstanding International Student awards.",
+    "amount": "$10,000–$25,000/year (varies by award and year)",
+    "eligibility": "International students applying to UBC; merit-based",
+    "keywords": "UBC,international,entrance,merit",
+    "deadline": "deadlines tied to admission/scholarship application cycle (typically late Nov/Dec for many awards)",
+    "region": "University-specific (UBC)"
+  },
+  {
+    "title": "University of Toronto — Lester B. Pearson International Scholarship",
+    "provider": "University of Toronto",
+    "description": "Highly competitive full-support scholarship for exceptional international students (covers tuition, books, incidental fees, and full residence support).",
+    "amount": "full undergraduate support for 4 years (tuition + fees + residence)",
+    "eligibility": "International high-school students nominated by their school; extraordinary academic and leadership record",
+    "keywords": "UofT,Pearson,international,full scholarship,leadership",
+    "deadline": "school nomination and student application deadlines each autumn (dates vary by cycle)",
+    "region": "University-specific (U of T) - international"
+  },
+  {
+    "title": "University of Toronto — President's Scholars of Excellence Program",
+    "provider": "University of Toronto",
+    "description": "Entrance scholarship program recognizing outstanding incoming students (merit-based awards).",
+    "amount": "approx. $15,000 (varies by category)",
+    "eligibility": "Top incoming domestic and international students at UofT campuses",
+    "keywords": "UofT,entrance,scholarship,merit",
+    "deadline": "linked to UofT admission/scholarship timeline (check U of T site for current dates)",
+    "region": "University-specific (U of T)"
+  },
+  {
+    "title": "McGill University — Major Entrance Scholarships",
+    "provider": "McGill University",
+    "description": "Central entrance scholarships for incoming undergraduates (major and one-year awards).",
+    "amount": "Major awards: $12,000–$48,000 (distributed as annual renewals); one-year awards ~ $3,000",
+    "eligibility": "Incoming undergraduate students (admissions & scholarship deadlines differ by applicant type)",
+    "keywords": "McGill,entrance,merit,undergraduate",
+    "deadline": "applicant deadlines vary by origin: February (rest of Canada), March (Quebec CEGEP), earlier for international — check McGill",
+    "region": "University-specific (McGill)"
+  },
+  {
+    "title": "Queen's University — Chancellor's Scholarship",
+    "provider": "Queen's University",
+    "description": "Major admission award recognizing outstanding academic and leadership achievements.",
+    "amount": "$48,000 ($12,000 x 4 years) (renewable)",
+    "eligibility": "Top incoming students nominated/selected via Queen's major awards process",
+    "keywords": "Queen's,chancellor,entrance,leadership,academic",
+    "deadline": "major admission awards application window (often Dec–Feb; Chancellor's MAA deadline commonly early December)",
+    "region": "University-specific (Queen's)"
+  }
+]
